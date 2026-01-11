@@ -1,0 +1,5 @@
+com\mycompany\ejemplod_solid\EjemploD_solid.class
+com\mycompany\ejemplod_solid\Notificacion.class
+com\mycompany\ejemplod_solid\EnviarCorreo.class
+com\mycompany\ejemplod_solid\Enviar.class
+com\mycompany\ejemplod_solid\NotificacionServicio.class
